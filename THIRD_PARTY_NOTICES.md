@@ -91,6 +91,7 @@ program, which this file and the `licenses` folder do.
 | bzip2 1.0.8 (`_bz2.pyd`) | bzip2 license (BSD-style) | `licenses/bzip2-LICENSE.txt` |
 | xz / liblzma (`_lzma.pyd`) | 0BSD | `licenses/xz-liblzma-LICENSE.txt` |
 | Zstandard library (`_zstd.pyd`) | BSD-3-Clause | `licenses/zstd-LICENSE.txt` |
+| Lucide icons 1.82.0 (the line icons on menus and buttons, embedded in `audio_tools_qt/ui/icon_data.py`), Copyright (c) 2026 Lucide Icons and Contributors; parts derived from Feather, Copyright (c) 2013-present Cole Bemis | ISC / MIT | `licenses/Lucide-LICENSE.txt` |
 | SQLite 3.50.4 (`sqlite3.dll`) | Public domain | - |
 | Microsoft Visual C++ runtime (`msvcp140*.dll`, `vcruntime140*.dll`) | Microsoft redistributable files | distributed under the Visual Studio redistribution terms |
 
@@ -186,6 +187,24 @@ data stays under their own terms:
 - **MusicBrainz** and **Cover Art Archive**, **radio-browser.info**,
   **GnuDb**, **ListenBrainz** and **Last.fm** (with your own account) - under
   their own terms of use.
+
+## AI runtime of the Professional tab (Audio Restoration Toolbox only)
+
+Nothing of it is part of the program. Only when you choose *Install AI
+Runtime…* on the Professional tab does the program download, into a folder
+you choose, and from their publishers:
+
+- **Python** (python.org, PSF License) with **pip** (MIT)
+- **PyTorch** (download.pytorch.org, BSD-3-Clause) and **NumPy** (BSD-3-Clause)
+- **Demucs** (Meta, MIT) with **huggingface_hub** (Apache-2.0) and
+  **OmegaConf** (BSD-3-Clause), and their own dependencies from pypi.org
+
+Models are downloaded the first time a tool needs one: the **Demucs** weights
+(Meta, MIT) from huggingface.co/adefossez, and **Apollo** - code and weights
+by Kai Li and Yi Luo, Tsinghua University / Tencent AI Lab, licensed
+CC BY-SA 4.0 - from github.com/JusperLee/Apollo and
+huggingface.co/JusperLee/Apollo. Each stays under its own licence;
+*Remove…* on the same tab deletes all of it.
 
 ---
 

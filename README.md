@@ -46,6 +46,7 @@ Unchanged where possible: a file the device can play goes to it unchanged. Anyth
 - Sound profile per output device: gain, balance, effects and EQ are saved per device and switch along when the device changes, for example headphone DAC versus speaker DAC.
 - EQ per album or folder: a curve that loads with the album. The previous one returns as soon as a different album plays.
 - Measure EQ level match: tells you by how many dB the EQ makes the current track louder or quieter, for a fair A/B comparison.
+- Room correction: plays through a FIR filter (impulse response as WAV, FLAC or AIFF) from REW, rePhase, Acourate or Audiolense, per sample rate or converted, delay compensated, computed in 64-bit float. Saved with each device's sound profile.
 
 ***Displays and information***
 - Level meters as peak/RMS bars with hold values or as analog VU needles, plus a spectrum analyzer with 24 bands and a dBFS scale.
@@ -54,6 +55,7 @@ Unchanged where possible: a file the device can play goes to it unchanged. Anyth
 - Release info from MusicBrainz, Discogs and Wikipedia, read-only.
 - Scrobbling to ListenBrainz and Last.fm, optional and off until you enable a service. Plays made offline are sent later. For Last.fm only a session key is stored, never the password.
 - Track properties: format, bit depth, measured bitrate, compression, length, location.
+- Track Analysis (right-click a track): sample and true peak, RMS, crest factor, LUFS, loudness range, PLR, DR value, noise floor, phase correlation, clipping, inter-sample overs and a lossy lowpass check, with the whole track's spectrum. Copied as text or exported as Markdown.
 
 ***Discs without ripping***
 - Audio CDs play straight from the drive, titled from CD-Text or MusicBrainz, gapless, with EQ and all effects. Pre-emphasis is de-emphasized as in a CD player. A scratched sector is read again instead of aborting the track.
