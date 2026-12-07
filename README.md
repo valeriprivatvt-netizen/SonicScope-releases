@@ -38,6 +38,7 @@ Unchanged where possible: a file the device can play goes to it unchanged. Anyth
 - Source column: reads the codec from the file's bytes, not its extension. An MP3 saved as .flac therefore shows up as ⚠ MP3 in .flac.
 - Cover art spans the rows of an album. A folder with several scans runs as a slideshow, for example for a booklet.
 - Mini Player, optionally always on top. Media keys also system-wide (Windows), on Linux via the desktop's media controls (MPRIS).
+- Right-click menu with favorites: the entries you use every day stand at the top, one click each. Ctrl+click adds an entry or takes it off; ★ Customize Menu Favorites… sets their order.
 
 ***Sound***
 - Gain (−24 to +12 dB), balance, mute and the system volume in one place.
@@ -50,12 +51,13 @@ Unchanged where possible: a file the device can play goes to it unchanged. Anyth
 
 ***Displays and information***
 - Level meters as peak/RMS bars with hold values or as analog VU needles, plus a spectrum analyzer with 24 bands and a dBFS scale.
+- Live loudness under the level bars: LUFS momentary, short-term and integrated, also per channel with the L−R difference, and the DR value of what has played so far.
 - Synchronized lyrics from an .lrc file or the lyrics tag. The current line follows along, a click jumps to it.
 - Listening statistics: most played tracks and albums per period, listening time per week, albums never played.
 - Release info from MusicBrainz, Discogs and Wikipedia, read-only.
 - Scrobbling to ListenBrainz and Last.fm, optional and off until you enable a service. Plays made offline are sent later. For Last.fm only a session key is stored, never the password.
 - Track properties: format, bit depth, measured bitrate, compression, length, location.
-- Track Analysis (right-click a track): sample and true peak, RMS, crest factor, LUFS, loudness range, PLR, DR value, noise floor, phase correlation, clipping, inter-sample overs and a lossy lowpass check, with the whole track's spectrum. Copied as text or exported as Markdown.
+- Track Analysis (right-click a track): sample and true peak, RMS, crest factor, LUFS, loudness range, PLR, DR value, noise floor, phase correlation, clipping, inter-sample overs and a lossy lowpass check, with the whole track's spectrum. Phase correlation also in bass, mids and treble, with a line saying what a low value means. Copied as text or exported as Markdown.
 
 ***Discs without ripping***
 - Audio CDs play straight from the drive, titled from CD-Text or MusicBrainz, gapless, with EQ and all effects. Pre-emphasis is de-emphasized as in a CD player. A scratched sector is read again instead of aborting the track.
@@ -145,7 +147,7 @@ Unchanged where possible: a file the device can play goes to it unchanged. Anyth
 - Convert into the other pane with ready-made targets (FLAC, FLAC 16/44.1, WavPack, MP3 320, Opus, AAC) or the Converter's settings.
 - Preview an audio file in the other pane (Ctrl+Shift+Q): spectrogram and the Quality & Lineage verdict.
 - FTP, FTPS and SFTP, network shares and network drives. Passwords are never saved.
-- Dispatcher: send files and folders by right-click to the Player, queue, Library, Playlist Editor, Converter or Viewer.
+- Dispatcher: send files and folders by right-click to the Player, queue, Library, Playlist Editor, Converter or Viewer. Favorites bring entries from Tools › to the top of the right-click menu.
 
 **Viewer**: Markdown, HTML and JSON.
 
