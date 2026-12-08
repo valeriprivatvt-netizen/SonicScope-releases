@@ -196,9 +196,10 @@ SonicScope keeps everything it remembers in one settings folder:
 
 | Installed from | Settings folder |
 |---|---|
-| Windows `.zip`, Linux `.tar.gz` | `configs`, next to `SonicScope.exe` (Linux: `SonicScope`) |
+| Windows `.zip`, Linux `.tar.gz` | `<root dir>\configs`, where `<root dir>` is the folder you unpacked SonicScope into (the one with `SonicScope.exe`, on Linux `SonicScope`) |
 | `.deb`, AppImage | `~/.vinyl_noise_reduction` |
-| A program folder you cannot write to, such as `C:\Program Files` | `.vinyl_noise_reduction` in your user folder, e.g. `C:\Users\<name>\.vinyl_noise_reduction` |
+
+**Exception:** only if SonicScope cannot write into its own folder, for example because it was unpacked into `C:\Program Files`, it keeps its data in `C:\Users\<name>\.vinyl_noise_reduction` instead (Linux: `~/.vinyl_noise_reduction`). Unpack it into a folder you can write to, and everything stays in `<root dir>\configs`.
 
 **To open it:** File Manager ▸ **★** (Ctrl+D) ▸ **Places** ▸ **This app's settings folder**.
 
@@ -237,7 +238,7 @@ Bis Version 1.2.5 hieß SonicScope AudioCluster.
 
 - **Windows:** die `.zip` entpacken und `SonicScope.exe` starten. Es wird nichts installiert. Meldet Windows „Der Computer wurde durch Windows geschützt“, dann auf **Weitere Informationen → Trotzdem ausführen** klicken. Das Programm ist nicht signiert.
 - **Linux:** `.tar.gz`, `.deb` oder AppImage, wie in der Tabelle oben. Zusätzlich werden `libportaudio2` und `libwavpack1` gebraucht.
-- **Einstellungen und Daten:** im Ordner `configs` neben `SonicScope.exe`. Beim `.deb` und beim AppImage in `~/.vinyl_noise_reduction`. Ist der Programmordner nicht beschreibbar, etwa unter `C:\Program Files`, dann in `.vinyl_noise_reduction` im Benutzerordner. Dort liegen auch Playlists, die Datenbank der Bibliothek (Bewertungen, Wiedergabezähler), eigene EQ-Presets und Radiosender. Direkt hin: Dateimanager ▸ **★** (Strg+D) ▸ **Orte** ▸ **Einstellungsordner dieser Anwendung**.
+- **Einstellungen und Daten:** in `<Programmordner>\configs`, also im Ordner `configs` neben `SonicScope.exe`. Beim `.deb` und beim AppImage in `~/.vinyl_noise_reduction`. Nur wenn SonicScope in seinen eigenen Ordner nicht schreiben darf, etwa weil es unter `C:\Program Files` entpackt wurde, landen sie in `C:\Users\<Name>\.vinyl_noise_reduction`. Darum am besten in einen Ordner entpacken, in den Sie schreiben dürfen. Dort liegen auch Playlists, die Datenbank der Bibliothek (Bewertungen, Wiedergabezähler), eigene EQ-Presets und Radiosender. Direkt hin: Dateimanager ▸ **★** (Strg+D) ▸ **Orte** ▸ **Einstellungsordner dieser Anwendung**.
 - **Update:** die neue Version in einen neuen Ordner entpacken, SonicScope schließen und den Ordner `configs` aus dem alten Programmordner in den neuen kopieren (Dateien ersetzen). Nicht über den alten Ordner entpacken: die mitgelieferte `configs/eq_preset_library.json` würde die Datei mit Ihren eigenen EQ-Presets ersetzen. Beim `.deb` und beim AppImage ist nichts zu tun.
 - **Sicherung und Neuanfang:** bei geschlossenem SonicScope den Einstellungsordner kopieren. **Hilfe ▸ Lokale Daten zurücksetzen...** löscht alles, was sich das Programm auf diesem Computer merkt (Einstellungen, Playlists, Verlauf, Lesezeichen, Bibliotheks-Datenbank, Caches, Logs). Presets und die Sprache bleiben, Ihre Audiodateien werden nicht angefasst.
 
@@ -253,7 +254,7 @@ SonicScope — бесплатный Hi-Res аудиоплеер для Windows �
 
 - **Windows:** распакуйте `.zip` и запустите `SonicScope.exe`. Установка не нужна. Если Windows пишет «Система Windows защитила ваш компьютер», нажмите **Подробнее → Выполнить в любом случае**. Программа не подписана.
 - **Linux:** `.tar.gz`, `.deb` или AppImage, см. таблицу выше. Также нужны `libportaudio2` и `libwavpack1`.
-- **Настройки и данные:** в папке `configs` рядом с `SonicScope.exe`. Для `.deb` и AppImage — в `~/.vinyl_noise_reduction`. Если в папку программы нельзя записывать, например в `C:\Program Files`, — в `.vinyl_noise_reduction` в папке пользователя. Там же плейлисты, база данных библиотеки (оценки, счётчики прослушиваний), собственные пресеты эквалайзера и радиостанции. Быстро открыть: Файлы ▸ **★** (Ctrl+D) ▸ **Расположения** ▸ **Папка настроек этого приложения**.
+- **Настройки и данные:** в `<папка программы>\configs`, то есть в папке `configs` рядом с `SonicScope.exe`. Для `.deb` и AppImage — в `~/.vinyl_noise_reduction`. Только если SonicScope не может записывать в свою папку, например потому что распакован в `C:\Program Files`, данные попадают в `C:\Users\<имя>\.vinyl_noise_reduction`. Поэтому лучше распаковывать в папку, доступную для записи. Там же плейлисты, база данных библиотеки (оценки, счётчики прослушиваний), собственные пресеты эквалайзера и радиостанции. Быстро открыть: Файлы ▸ **★** (Ctrl+D) ▸ **Расположения** ▸ **Папка настроек этого приложения**.
 - **Обновление:** распакуйте новую версию в новую папку, закройте SonicScope и скопируйте папку `configs` из старой папки программы в новую (с заменой файлов). Не распаковывайте поверх старой папки: входящий в комплект `configs/eq_preset_library.json` заменит файл с вашими пресетами эквалайзера. Для `.deb` и AppImage ничего делать не нужно.
 - **Резервная копия и сброс:** при закрытом SonicScope скопируйте папку настроек. **Справка ▸ Сбросить локальные данные...** удаляет всё, что программа запомнила на этом компьютере (настройки, плейлисты, историю, закладки, базу данных библиотеки, кэши, логи). Пресеты и язык сохраняются, ваши аудиофайлы не затрагиваются.
 
