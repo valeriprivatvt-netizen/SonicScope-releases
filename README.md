@@ -138,7 +138,7 @@ Unchanged where possible: a file the device can play goes to it unchanged. Anyth
 - Audio only hides everything else. Columns for length and format (“FLAC 24/192”), the total length of an album in the status bar.
 - Multi-rename from tags ([track] - [title]), with preview. Edit tags for a whole album.
 - Archives: unpack ZIP, 7z, RAR, TAR.
-- Find files in all subfolders, also in several folders and drives at once: by name, by tags (artist:floyd, year:1970-1979), by missing tags or cover, by sample rate, bit depth, lossless/lossy, length and date. - - Searches can be saved, results stored as text or CSV.
+- Find files in all subfolders, also in several folders and drives at once: by name, by tags (artist:floyd, year:1970-1979), by missing tags or cover, by sample rate, bit depth, lossless/lossy, length and date. Searches can be saved, results stored as text or CSV.
 - Check audio files: FLAC and WavPack against their built-in checksum, find damaged or truncated MP3, WAV and DSD files.
 - Album check: missing, duplicate or gapped track numbers, inconsistent album tags, mixed formats, missing covers or ReplayGain, with fixes.
 - Duplicates by audio content: the same samples in a different container or with different tags, and the same recording re-encoded or remastered.
@@ -190,6 +190,31 @@ On Linux the system also needs `libportaudio2` (sound output) and `libwavpack1` 
 
 **Windows SmartScreen:** the program is not signed, so on the first start Windows may say "Windows protected your PC". Click **More info → Run anyway**. Each release lists the SHA-256 checksum of every file, so you can check that your download is the original one.
 
+## Settings and your data
+
+SonicScope keeps everything it remembers in one settings folder:
+
+| Installed from | Settings folder |
+|---|---|
+| Windows `.zip`, Linux `.tar.gz` | `configs`, next to `SonicScope.exe` (Linux: `SonicScope`) |
+| `.deb`, AppImage | `~/.vinyl_noise_reduction` |
+| A program folder you cannot write to, such as `C:\Program Files` | `.vinyl_noise_reduction` in your user folder, e.g. `C:\Users\<name>\.vinyl_noise_reduction` |
+
+**To open it:** File Manager ▸ **★** (Ctrl+D) ▸ **Places** ▸ **This app's settings folder**.
+
+**What is in it:** the settings of every tab, window positions and remembered folders; the Player's playlists, resume points, history and bookmarks; the sound profiles per output device; your own EQ presets; your radio stations; the File Manager's tabs and favorites; the Library database (`library.db`) with ratings, custom tags and play counts; the scrobbling settings; caches and logs. Your audio files are never stored there.
+
+**Portable:** with the `.zip` and the `.tar.gz`, the program and its data stay together in one folder. Copy that folder to another computer or a USB stick and your settings come along. Each unpacked copy has its own settings, so an older version kept in another folder stays as it was.
+
+**Updating to a new version:**
+- `.zip` or `.tar.gz`: unpack the new version into a new folder. Close SonicScope, then copy the `configs` folder from the old program folder into the new one and let it replace the files there. Do not unpack the new version over the old folder: it ships its own `configs/eq_preset_library.json`, which would replace the file that holds your own EQ presets.
+- `.deb` or AppImage: nothing to do. The new version finds your settings in `~/.vinyl_noise_reduction`.
+- Coming from AudioCluster (up to 1.2.5): the same. Copy the `configs` folder from the AudioCluster folder.
+
+**Backup:** close SonicScope first, because it saves part of its settings when it closes. Then copy the settings folder. To restore it, copy it back while SonicScope is closed. The Library can also export ratings and play counts on their own.
+
+**Starting over:** **Help ▸ Reset Local Data…** removes everything the app remembers on this computer and restarts it: settings and remembered folders, recently opened files, playlists, resume points, history, bookmarks, the Library database, caches and logs. Presets and the interface language are kept. Your audio files are not touched.
+
 ## Licence
 
 SonicScope is free for personal, non-commercial use. You may pass it on free of charge, as long as the copy is complete and unchanged. The full terms are in [LICENSE](LICENSE).
@@ -212,6 +237,9 @@ Bis Version 1.2.5 hieß SonicScope AudioCluster.
 
 - **Windows:** die `.zip` entpacken und `SonicScope.exe` starten. Es wird nichts installiert. Meldet Windows „Der Computer wurde durch Windows geschützt“, dann auf **Weitere Informationen → Trotzdem ausführen** klicken. Das Programm ist nicht signiert.
 - **Linux:** `.tar.gz`, `.deb` oder AppImage, wie in der Tabelle oben. Zusätzlich werden `libportaudio2` und `libwavpack1` gebraucht.
+- **Einstellungen und Daten:** im Ordner `configs` neben `SonicScope.exe`. Beim `.deb` und beim AppImage in `~/.vinyl_noise_reduction`. Ist der Programmordner nicht beschreibbar, etwa unter `C:\Program Files`, dann in `.vinyl_noise_reduction` im Benutzerordner. Dort liegen auch Playlists, die Datenbank der Bibliothek (Bewertungen, Wiedergabezähler), eigene EQ-Presets und Radiosender. Direkt hin: Dateimanager ▸ **★** (Strg+D) ▸ **Orte** ▸ **Einstellungsordner dieser Anwendung**.
+- **Update:** die neue Version in einen neuen Ordner entpacken, SonicScope schließen und den Ordner `configs` aus dem alten Programmordner in den neuen kopieren (Dateien ersetzen). Nicht über den alten Ordner entpacken: die mitgelieferte `configs/eq_preset_library.json` würde die Datei mit Ihren eigenen EQ-Presets ersetzen. Beim `.deb` und beim AppImage ist nichts zu tun.
+- **Sicherung und Neuanfang:** bei geschlossenem SonicScope den Einstellungsordner kopieren. **Hilfe ▸ Lokale Daten zurücksetzen...** löscht alles, was sich das Programm auf diesem Computer merkt (Einstellungen, Playlists, Verlauf, Lesezeichen, Bibliotheks-Datenbank, Caches, Logs). Presets und die Sprache bleiben, Ihre Audiodateien werden nicht angefasst.
 
 Die Nutzung ist für private, nicht-kommerzielle Zwecke kostenlos. Weitergeben dürfen Sie das Programm kostenlos und nur vollständig und unverändert. Die Bedingungen stehen in [LICENSE](LICENSE).
 
@@ -225,5 +253,8 @@ SonicScope — бесплатный Hi-Res аудиоплеер для Windows �
 
 - **Windows:** распакуйте `.zip` и запустите `SonicScope.exe`. Установка не нужна. Если Windows пишет «Система Windows защитила ваш компьютер», нажмите **Подробнее → Выполнить в любом случае**. Программа не подписана.
 - **Linux:** `.tar.gz`, `.deb` или AppImage, см. таблицу выше. Также нужны `libportaudio2` и `libwavpack1`.
+- **Настройки и данные:** в папке `configs` рядом с `SonicScope.exe`. Для `.deb` и AppImage — в `~/.vinyl_noise_reduction`. Если в папку программы нельзя записывать, например в `C:\Program Files`, — в `.vinyl_noise_reduction` в папке пользователя. Там же плейлисты, база данных библиотеки (оценки, счётчики прослушиваний), собственные пресеты эквалайзера и радиостанции. Быстро открыть: Файлы ▸ **★** (Ctrl+D) ▸ **Расположения** ▸ **Папка настроек этого приложения**.
+- **Обновление:** распакуйте новую версию в новую папку, закройте SonicScope и скопируйте папку `configs` из старой папки программы в новую (с заменой файлов). Не распаковывайте поверх старой папки: входящий в комплект `configs/eq_preset_library.json` заменит файл с вашими пресетами эквалайзера. Для `.deb` и AppImage ничего делать не нужно.
+- **Резервная копия и сброс:** при закрытом SonicScope скопируйте папку настроек. **Справка ▸ Сбросить локальные данные...** удаляет всё, что программа запомнила на этом компьютере (настройки, плейлисты, историю, закладки, базу данных библиотеки, кэши, логи). Пресеты и язык сохраняются, ваши аудиофайлы не затрагиваются.
 
 Программа бесплатна для личного некоммерческого использования. Передавать её другим можно бесплатно, только полностью и без изменений. Условия описаны в [LICENSE](LICENSE).
