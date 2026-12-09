@@ -9,8 +9,6 @@ A free hi-res audio player for Windows and Linux, with tools for your music coll
 
 *Deutsch und Русский: see below.*
 
-Up to version 1.2.5, SonicScope was called AudioCluster.
-
 ## What it does
 
 **Player**: 
@@ -210,7 +208,6 @@ SonicScope keeps everything it remembers in one settings folder:
 **Updating to a new version:**
 - `.zip` or `.tar.gz`: unpack the new version into a new folder. Close SonicScope, then copy the `configs` folder from the old program folder into the new one and let it replace the files there. Do not unpack the new version over the old folder: it ships its own `configs/eq_preset_library.json`, which would replace the file that holds your own EQ presets.
 - `.deb` or AppImage: nothing to do. The new version finds your settings in `~/.vinyl_noise_reduction`.
-- Coming from AudioCluster (up to 1.2.5): the same. Copy the `configs` folder from the AudioCluster folder.
 
 **Backup:** close SonicScope first, because it saves part of its settings when it closes. Then copy the settings folder. To restore it, copy it back while SonicScope is closed. The Library can also export ratings and play counts on their own.
 
@@ -232,8 +229,6 @@ Please open an [issue](../../issues). Say which version and system you use, and 
 
 SonicScope ist ein kostenloser Hi-Res-Audioplayer für Windows und Linux, mit Werkzeugen für die eigene Musiksammlung: Player (bis 768 kHz, natives DSD, bit-perfekt), parametrischer EQ, Internetradio, Konverter, CD-Ripper, Cue-Sheet-Editor, Bibliothek und Dateimanager. Die Oberfläche gibt es auf Deutsch (**Ansicht ▸ Sprache**).
 
-Bis Version 1.2.5 hieß SonicScope AudioCluster.
-
 **[⬇ Neueste Version herunterladen](../../releases/latest)**
 
 - **Windows:** die `.zip` entpacken und `SonicScope.exe` starten. Es wird nichts installiert. Meldet Windows „Der Computer wurde durch Windows geschützt“, dann auf **Weitere Informationen → Trotzdem ausführen** klicken. Das Programm ist nicht signiert.
@@ -247,8 +242,6 @@ Die Nutzung ist für private, nicht-kommerzielle Zwecke kostenlos. Weitergeben d
 ## Русский
 
 SonicScope — бесплатный Hi-Res аудиоплеер для Windows и Linux с инструментами для музыкальной коллекции: плеер (до 768 кГц, нативный DSD, bit-perfect), параметрический эквалайзер, интернет-радио, конвертер, риппер CD, редактор cue, библиотека и файловый менеджер. Интерфейс есть на русском (**Вид ▸ Язык**).
-
-До версии 1.2.5 SonicScope назывался AudioCluster.
 
 **[⬇ Скачать последнюю версию](../../releases/latest)**
 
