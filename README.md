@@ -67,6 +67,43 @@ Shows and edits Markdown, HTML and JSON, including the app's guides and reports.
 
 The interface is in English, German and Russian (**View ▸ Language**). **Help ▸ Guide** (F1) explains every tab.
 
+## ⚠️ Windows: "Windows protected your PC" / "Der Computer wurde geschützt"
+
+SonicScope is free software and is **not** shipped with a paid code-signing
+certificate, so Windows may show a SmartScreen warning or block the file on
+first run. **This does not mean the file is malware** — Windows simply does
+not recognize it yet.
+
+**English**
+- **SmartScreen dialog:** click *More info* → *Run anyway*.
+- **File blocked:** right-click the downloaded **ZIP** → *Properties* →
+  bottom, under *Security*, tick *Unblock* → *OK*. Then extract and run.
+- **Smart App Control:** if active, it can only be turned off system-wide
+  (Windows Security → App & browser control → Smart App Control). Affects only
+  freshly set-up Windows 11 systems.
+
+**Deutsch**
+- **SmartScreen-Fenster:** auf *Weitere Informationen* → *Trotzdem ausführen*.
+- **Datei blockiert:** Rechtsklick auf die heruntergeladene **ZIP** →
+  *Eigenschaften* → unten bei *Sicherheit* den Haken *Zulassen* setzen → *OK*.
+  Danach entpacken und starten.
+- **Smart App Control:** lässt sich nur systemweit abschalten (Windows-
+  Sicherheit → App- & Browsersteuerung → Smart App Control). Betrifft nur neu
+  eingerichtete Windows-11-Systeme.
+
+**Русский**
+- **Окно SmartScreen:** нажмите *Подробнее* → *Выполнить в любом случае*.
+- **Файл заблокирован:** правый клик по скачанному **ZIP** → *Свойства* →
+  внизу в разделе *Безопасность* установите флажок *Разблокировать* → *ОК*.
+  Затем распакуйте и запустите.
+- **Smart App Control:** отключается только для всей системы (Безопасность
+  Windows → Управление приложениями и браузером → Smart App Control).
+  Затрагивает только недавно установленные системы Windows 11.
+
+> **Tip / Tipp / Совет:** Unblock the **ZIP** *before* extracting — then all
+> extracted files inherit the permission and the app starts without further
+> warnings.
+
 ## Download and start
 
 Pick a file from the [latest release](../../releases/latest):
@@ -79,7 +116,6 @@ Pick a file from the [latest release](../../releases/latest):
 | Linux, single file | `sonicscope-x.y.z-x86_64.AppImage` | `chmod +x` it, then run it. |
 
 - **Linux** also needs `libportaudio2` (sound output) and `libwavpack1` (WavPack and DSD).
-- **Windows SmartScreen:** the program is not signed. If Windows says "Windows protected your PC", click **More info → Run anyway**.
 - Each release lists the **SHA-256** checksum of every file, so you can check your download.
 
 ## Settings and your data
