@@ -31,7 +31,7 @@ A free hi-res audio player for Windows and Linux, with tools for your music coll
 16 bands (bell, shelf, high- and low-pass, notch, band-pass), ±14 dB, Q 0.1–20, in zero, minimum or linear phase. Left and right can be set apart. A simple mode (tilt, bass, treble) gets you started, and presets come built in. Ctrl+Shift+E switches the EQ off and on for an A/B comparison.
 
 ### Radio
-![Wavevanta Basic: Radio tab with Real Quality check, VU meters and Scheduled Recordings](images/radio.jpg)
+![Wavevanta Basic: Radio tab with the Real Quality check, VU meters and My Stations](images/radio.jpg)
 
 MP3, AAC/HE-AAC, Ogg Vorbis, Ogg Opus and lossless FLAC streams, also over HLS and MPEG-DASH. 281 stations from 52 countries are built in, and about 60,000 more can be searched at radio-browser.info. A Real Quality check shows where a stream's highs really end, and a leveller brings every station to the same loudness. Recording (also back to the start of the current title) keeps the stream as it is, without re-encoding. Recordings can also be scheduled.
 
