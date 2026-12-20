@@ -16,6 +16,8 @@ A free hi-res audio player for Windows and Linux, with tools for your music coll
 ## What's inside
 
 ### Player
+![Wavevanta Basic: Player tab with the Sound menu and the Mini Player](images/player.jpg)
+
 - **Playback:** PCM up to 768 kHz, native DSD (DoP up to DSD256 where the DAC allows it), bit-exact 32-bit output, gapless, through WASAPI Exclusive on Windows or an ALSA hw device on Linux. Resampling (soxr, highest quality) only when the device needs it, to the rate that loses least.
 - **Discs:** audio CDs straight from the drive, and the audio of music DVDs.
 - **Playlists:** several playlists as tabs, smart playlists, queue, shuffle by album, crossfade, A-B loop, bookmarks, resume per track and sleep timer. The Source column shows the real codec, such as ⚠ MP3 in .flac. Mini player and media keys.
@@ -27,6 +29,8 @@ A free hi-res audio player for Windows and Linux, with tools for your music coll
 16 bands (bell, shelf, high- and low-pass, notch, band-pass), ±14 dB, Q 0.1–20, in zero, minimum or linear phase. Left and right can be set apart. A simple mode (tilt, bass, treble) gets you started, and presets come built in. Ctrl+Shift+E switches the EQ off and on for an A/B comparison.
 
 ### Radio
+![Wavevanta Basic: Radio tab with Real Quality check, VU meters and Scheduled Recordings](images/radio.jpg)
+
 MP3, AAC/HE-AAC, Ogg Vorbis, Ogg Opus and lossless FLAC streams, also over HLS and MPEG-DASH. 281 stations from 52 countries are built in, and about 60,000 more can be searched at radio-browser.info. A Real Quality check shows where a stream's highs really end, and a leveller brings every station to the same loudness. Recording (also back to the start of the current title) keeps the stream as it is, without re-encoding. Recordings can also be scheduled.
 
 ### Playlist Editor
