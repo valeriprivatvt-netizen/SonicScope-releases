@@ -26,6 +26,8 @@ A free hi-res audio player for Windows and Linux, with tools for your music coll
 - **Analysis:** Track Analysis (true peak, LUFS, loudness range, DR, noise floor, phase per band, clipping, lossy lowpass check) and an ABX blind test of two tracks.
 
 ### Parametric EQ
+![Wavevanta Basic: Parametric EQ tab with 16 bands, the combined response over the spectrum and the Phase menu](images/parametric-eq.jpg)
+
 16 bands (bell, shelf, high- and low-pass, notch, band-pass), ±14 dB, Q 0.1–20, in zero, minimum or linear phase. Left and right can be set apart. A simple mode (tilt, bass, treble) gets you started, and presets come built in. Ctrl+Shift+E switches the EQ off and on for an A/B comparison.
 
 ### Radio
@@ -34,12 +36,18 @@ A free hi-res audio player for Windows and Linux, with tools for your music coll
 MP3, AAC/HE-AAC, Ogg Vorbis, Ogg Opus and lossless FLAC streams, also over HLS and MPEG-DASH. 281 stations from 52 countries are built in, and about 60,000 more can be searched at radio-browser.info. A Real Quality check shows where a stream's highs really end, and a leveller brings every station to the same loudness. Recording (also back to the start of the current title) keeps the stream as it is, without re-encoding. Recordings can also be scheduled.
 
 ### Playlist Editor
+![Wavevanta Basic: Playlist Editor with 38 tracks and the CUE Sheet Entries window](images/playlist-editor.jpg)
+
 Creates and edits cue sheets, finds tracks from silence or by ear and takes over titles from MusicBrainz, Discogs and Wikipedia. It splits a recording into track files and writes tags without re-encoding.
 
 ### Library
+![Wavevanta Basic: Library in the cover grid with the Quick view list](images/library.jpg)
+
 A database of your music folders with a search language, for example `artist:"miles davis" year:1955..1965 rate>=176400 lossy:no`. It has saved searches, quick views, and list, cover and tree views. Ratings and tags live in the database, and it never writes to your audio files. It also finds duplicates, missing files and missing covers.
 
 ### File Manager
+![Wavevanta Basic: File Manager with two panes, audio columns and the Tools menu](images/file-manager.jpg)
+
 Two panes with tabs and safe copying. It compares folders and shows audio columns (length, "FLAC 24/192"). It renames from tags, unpacks archives and finds files by tags, rate or format. It checks files (FLAC/WavPack checksums, damaged MP3 or WAV), whole albums, and duplicates by audio content. It writes ReplayGain tags, embeds covers, and connects to FTP/SFTP and network shares.
 
 ## Formats
