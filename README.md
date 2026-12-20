@@ -9,6 +9,7 @@ A free hi-res audio player for Windows and Linux, with tools for your music coll
 ## Highlights
 
 - **Bit-perfect hi-res playback:** PCM up to 768 kHz and native DSD, gapless. The DAC gets the file's own rate whenever it accepts it.
+- **Sound as true to the recording as your DAC allows:** WASAPI Exclusive (Windows) or a direct ALSA hw device (Linux) bypasses the system mixer, so no other program and no system setting changes the sound. With **Bit-Perfect Output** the file's samples reach the DAC exactly as they are stored, and the Player shows whether the running track really plays bit-perfect. If something has to change, it is done as gently as possible: resampling only when the DAC cannot take the file's rate, with soxr at its highest quality and to the rate that loses least (44.1 kHz goes up to 48 kHz rather than down). The sound path can run in 64-bit floating point. DSD goes to the DAC as native DSD (DoP), without conversion to PCM.
 - **Your sound, never in your files:** 16-band parametric EQ, room correction, crossfeed, bass boost and sound profiles per output device. Everything acts on playback only.
 - **Know your files:** Track Analysis gives LUFS, DR and true peak, and an ABX blind test of two tracks tells whether you really hear a difference.
 - **Tools for the collection:** Library, cue sheet editor, a two-pane file manager and internet radio with recording.
@@ -28,7 +29,18 @@ A free hi-res audio player for Windows and Linux, with tools for your music coll
 ### Parametric EQ
 ![Wavevanta Basic: Parametric EQ tab with 16 bands, the combined response over the spectrum and the Phase menu](images/parametric-eq.jpg)
 
-16 bands (bell, shelf, high- and low-pass, notch, band-pass), ±14 dB, Q 0.1–20, in zero, minimum or linear phase. Left and right can be set apart. A simple mode (tilt, bass, treble) gets you started, and presets come built in. Ctrl+Shift+E switches the EQ off and on for an A/B comparison.
+16 bands, each set freely: type (bell, low or high shelf, high-pass, low-pass, notch, band-pass), frequency from 10 Hz, gain ±14 dB and Q 0.1–20. Type the values or drag a band's marker on the plot (Shift for fine steps, mouse wheel for Q).
+
+- **Two modes:** *Simple* with three knobs (Tilt, Bass, Treble) to get started, *Advanced* with all 16 bands. The Simple curve carries over into Advanced for fine-tuning.
+- **Three phase modes:** *zero-phase*, *minimum-phase* (like an analog EQ, the ringing comes after the transient, the best choice for vinyl rips with clicks) and *linear-phase (FIR)*.
+- **What you really hear:** neighbouring bands overlap, so the bold curve and the *Delivers* column show the sum of all bands at every frequency, not only what each band is set to.
+- **Left and right apart:** any band can get its own gain for the right channel, for an unequal room or ears.
+- **Per band:** switch it off without losing its settings, or solo it to hear only that band.
+- **Aim, don't guess:** *Show spectrum* draws a track's spectrum behind the curve, so a cut lands on the resonance you can see.
+- **Same sound at every rate:** the bands follow their analog models, so a curve sounds the same at 44.1 kHz and at 352.8 kHz.
+- **Presets and exchange:** built-in genre and vinyl curves, your own presets with a preview before loading, and import and export as JSON or as an **Equalizer APO / REW** filter list, for example from a room measurement or a headphone curve from AutoEQ.
+- **Compare fairly:** undo, redo and a history of every step. Ctrl+Shift+E switches the EQ off and on from anywhere for an A/B comparison, and the Player's *EQ Level Compensation* measures how much louder the EQ makes a track, so the louder side does not simply win.
+- **Only where it should:** the EQ acts on playback only, never on your files. A band at 0 dB costs nothing, and native DSD (DoP) passes it untouched.
 
 ### Radio
 ![Wavevanta Basic: Radio tab with the Real Quality check, VU meters and My Stations](images/radio.jpg)
