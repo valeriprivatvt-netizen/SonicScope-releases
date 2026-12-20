@@ -11,7 +11,7 @@ A free hi-res audio player for Windows and Linux, with tools for your music coll
 - **Bit-perfect hi-res playback:** PCM up to 768 kHz and native DSD, gapless. The DAC gets the file's own rate whenever it accepts it.
 - **Sound as true to the recording as your DAC allows:** WASAPI Exclusive (Windows) or a direct ALSA hw device (Linux) bypasses the system mixer, so no other program and no system setting changes the sound. With **Bit-Perfect Output** the file's samples reach the DAC exactly as they are stored, and the Player shows whether the running track really plays bit-perfect. If something has to change, it is done as gently as possible: resampling only when the DAC cannot take the file's rate, with soxr at its highest quality and to the rate that loses least (44.1 kHz goes up to 48 kHz rather than down). The sound path can run in 64-bit floating point. DSD goes to the DAC as native DSD (DoP), without conversion to PCM.
 - **Your sound, never in your files:** 16-band parametric EQ, room correction, crossfeed, bass boost and sound profiles per output device. Everything acts on playback only.
-- **Know your files:** Track Analysis gives LUFS, DR and true peak, and an ABX blind test of two tracks tells whether you really hear a difference.
+- **Know your files:** Track Analysis gives LUFS, DR and true peak, the noise floor and the phase, and whether the highs end where a lossy encoder cuts them off.
 - **Tools for the collection:** Library, cue sheet editor, a two-pane file manager and internet radio with recording.
 
 ## What's inside
@@ -24,7 +24,7 @@ A free hi-res audio player for Windows and Linux, with tools for your music coll
 - **Playlists:** several playlists as tabs, smart playlists, queue, shuffle by album, crossfade, A-B loop, bookmarks, resume per track and sleep timer. The Source column shows the real codec, such as ⚠ MP3 in .flac. Mini player and media keys.
 - **Sound:** gain, balance, Normalize (ReplayGain or EBU R128, by track, album or auto), bass boost, loudness compensation, limiter, stereo widening, headphone crossfeed, speed 50–200 % and FIR room correction. Sound profiles per output device, EQ per album.
 - **Displays:** peak/RMS bars or VU needles, live LUFS and DR, spectrum and synchronized lyrics. Also listening statistics, release info from MusicBrainz, Discogs and Wikipedia, and scrobbling to ListenBrainz and Last.fm (off until you enable it).
-- **Analysis:** Track Analysis (true peak, LUFS, loudness range, DR, noise floor, phase per band, clipping, lossy lowpass check) and an ABX blind test of two tracks.
+- **Analysis:** Track Analysis (true peak, LUFS, loudness range, DR, noise floor, phase per band, clipping, lossy lowpass check).
 
 ### Parametric EQ
 ![Wavevanta Basic: Parametric EQ tab with 16 bands, the combined response over the spectrum and the Phase menu](images/parametric-eq.jpg)
